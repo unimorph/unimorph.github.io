@@ -114,9 +114,9 @@ The following {{ site.data.languages | size }} languages have been annotated acc
     <span class="detail1">
     <b>Download Data:</b>
     </span>
-    <a href="https://github.com/unimorph/{{ language.iso }}">repo</a>
+    <a href="https://github.com/unimorph/{{ language.data_repository | default: language.iso }}">repo</a>
     </li>
-    <li><span class="detail1"><b>Report Errors:</b></span> <a href="https://github.com/unimorph/{{ language.iso }}/issues">issues</a></li>
+    <li><span class="detail1"><b>Report Errors:</b></span> <a href="https://github.com/unimorph/{{ language.data_repository | default: language.iso }}/issues">issues</a></li>
     </ul>
     </div>
     <div class="mylist">
