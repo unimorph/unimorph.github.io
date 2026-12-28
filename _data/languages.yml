@@ -797,7 +797,8 @@
   adjectives: yes
 
 - name: Swahili
-  iso: swc
+  iso: swa
+  data_repository: swc
   flag: KE.svg
   forms: 14130 
   paradigms: 185
